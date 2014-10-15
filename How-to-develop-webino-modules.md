@@ -17,17 +17,17 @@ It is required to have installed the Webino Development Kit globally.
 
 - To install development toolkit, run `sudo npm install webino-devkit -g`
 
-## Setup module
+## Module setup 
 
 Setting up the development environment of a module.
 
 - Go to Webino modules directory, run `cd /var/www/webino/modules`
 
-### Automatically
+### Automatic
 1. Clone this repository and go to its directory
 1. Run `webino init`
 
-### Manually
+### Manual
 1. Clone this repository and go to its directory
 2. Run `npm install`
 3. Run `grunt update` to update module development environment
