@@ -1,5 +1,4 @@
 
-
 ## Prerequisites
 
 It's required to have installed the Webino Development Kit, globally.
@@ -16,7 +15,7 @@ Setting up the development environment for a module.
 
 1. Run `webino mod -name WebinoExample`, replace "WebinoExample" with required module name.
 
-### Manual
+### Semi-automatic
 
 1. Run `cd /var/www/public/webino/modules` to go into modules directory
 - Clone required module repository and go to its directory
