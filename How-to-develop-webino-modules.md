@@ -13,7 +13,7 @@ Webino Development Kit uses Grunt task runner for development automation.
 
 ## Prerequisites
 
-It is required to have installed the Webino Development Kit, globally.
+It's required to have installed the Webino Development Kit, globally.
 
 - To install development toolkit, run `sudo npm install webino-devkit -g`
 
