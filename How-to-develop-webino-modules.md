@@ -41,4 +41,15 @@ Setting up the development environment of a module.
   - *OPTIONAL: To specify the testing URI set the uri option, e.g. `grunt selenium_test -uri http://example.com/`*
   - *NOTE: Selenium server will be started/stopped automatically, assuming `/etc/init.d/selenium` is available to run.*
 
+## More informations
+
+### Workspace directories
+
+Webino development workspace directories:
+
+    /var/www/public/webino/
+        modules/
+            WebinoExample/
+        sites/
+            example.tld/
 
