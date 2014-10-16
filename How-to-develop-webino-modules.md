@@ -17,6 +17,11 @@ It's required to have installed the Webino Development Kit, globally.
 
 - To install development toolkit, run `sudo npm install webino-devkit -g`
 
+Installation of a toolkit will:
+
+- add the `webino` CLI command
+- create Webino development workspace directories
+
 ## Module setup 
 
 Setting up the development environment of a module.
