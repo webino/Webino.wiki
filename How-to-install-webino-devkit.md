@@ -1,0 +1,39 @@
+Webino Development Kit is an automation tool to accelerate the development of web applications based on Zend Framework 2.
+
+## Features
+
+- The `webino` command line tool
+- Uses Grunt task runner
+- Easy module development setup
+- Building, testing and analyzing modules
+- [TODO] Easy application development setup
+- [TODO] Generating and publishing modules, applications
+- [TODO] Building and testing aplications
+
+## Configuration
+
+Edit `~/.webino.json` configuration.
+
+## Requirements
+
+- [PHP 5.5](http://php.net/)
+- [Linux](http://www.ubuntu.com/download)
+- [NPM](https://npmjs.org/)
+- [Node.js](http://nodejs.org/)
+- [Grunt](http://gruntjs.com/)
+- [Selenium](http://www.seleniumhq.org/)
+- [HtmlUnit](http://htmlunit.sourceforge.net/)
+- [Web browser](https://www.google.com/intl/sk/chrome/browser/) (recommended)
+- `/var/www/public/` as a localhost web server root directory, by default
+
+## More informations
+
+### Workspace directories
+
+Webino development workspace directories:
+
+    /var/www/public/webino/
+        modules/
+            WebinoExample/
+        sites/
+            example.tld/
