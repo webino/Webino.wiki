@@ -1,4 +1,4 @@
-Webino developer Knowledge Base
+This is the place where you can learn how to develop web applications with Webino™ platform.
 
 ## Setup development environment
 Before any programming it's necessary, that you have configured your development environment properly.
