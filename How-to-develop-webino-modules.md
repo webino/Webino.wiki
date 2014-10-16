@@ -52,13 +52,13 @@ Setting up the development environment for a module.
 ## Testing
 
 1. Go to module directory
-5. Run `grunt show` to check module integration with the skeleton application 
-2. Run `webino build` to build the module
-2. Run `webino phpunit` to run PHPUnit tests
-4. Run `webino test` to run test and analyze
-5. Run `webino selenium_test` to run integration tests
+- Run `grunt show` to check module integration with the skeleton application 
+- Run `webino phpunit` to run PHPUnit tests
+- Run `webino test` to run test and analyze
+- Run `webino selenium_test` to run integration tests
   - *OPTIONAL: To specify the testing URI set the uri option, e.g. `grunt selenium_test -uri http://example.com/`*
   - *NOTE: Selenium server will be started/stopped automatically, assuming `/etc/init.d/selenium` is available to run.*
+- Run `webino build` to build the module
 
 ## More informations
 
