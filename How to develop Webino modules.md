@@ -36,6 +36,10 @@ Installation of a toolkit will:
 - add the `webino` CLI command
 - create Webino development workspace directories
 
+### Configure toolkit
+
+Edit `~/.webino.json` configuration.
+
 ## Module setup 
 
 Setting up the development environment for a module.
