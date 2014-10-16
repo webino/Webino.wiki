@@ -1,5 +1,13 @@
 Webino Development Kit uses Grunt task runner for development automation.
 
+## Features
+
+- The `webino` command line tool
+- Easy module development setup
+- Building, testing, analyzing modules
+- [TODO] Generating & publishing modules, applications
+- [TODO] Building & testing aplications
+
 ## Requirements
 
 - [PHP 5.5](http://php.net/)
@@ -28,9 +36,15 @@ Installation of a toolkit will:
 
 ## Module setup 
 
-Setting up the development environment of a module.
+Setting up the development environment for a module.
 
-1. Run `cd /var/www/public/webino/modules` to go into Webino modules directory
+### Automatic
+
+1. Run `webino mod -name WebinoExample`, replace 'WebinoExample' with required module name.
+
+### Manual
+
+1. Run `cd /var/www/public/webino/modules` to go into modules directory
 2. Clone required module repository and go to its directory
 3. Run `webino init`
 
