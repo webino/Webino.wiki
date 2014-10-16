@@ -16,6 +16,7 @@ Webino Development Kit uses Grunt task runner for development automation.
 - [Linux](http://www.ubuntu.com/download)
 - [NPM](https://npmjs.org/)
 - [Node.js](http://nodejs.org/)
+- [Grunt](http://gruntjs.com/)
 - [Selenium](http://www.seleniumhq.org/)
 - [HtmlUnit](http://htmlunit.sourceforge.net/)
 - [NetBeans](https://netbeans.org/downloads/) (recommended)
