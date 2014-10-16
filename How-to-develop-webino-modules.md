@@ -21,26 +21,18 @@ It is required to have installed the Webino Development Kit globally.
 
 Setting up the development environment of a module.
 
-- Go to Webino modules directory, run `cd /var/www/webino/modules`
-
-### Automatic
-1. Clone this repository and go to its directory
-1. Run `webino init`
-
-### Manual
-1. Clone this repository and go to its directory
-2. Run `npm install`
-3. Run `grunt update` to update module development environment
-4. Open project in (NetBeans) IDE
-5. To check module integration with the skeleton application run `grunt preview`
+1 Go to Webino modules directory, run `cd /var/www/webino/modules`
+2. Clone this repository and go to its directory
+3. Run `webino init`
 
 ## Testing
 
 1. Go to module directory
-2. Run `grunt build` to build the module
-2. Run `grunt phpunit` to run PHPUnit tests
-4. Run `grunt test` to run test and analyze
-5. Run `grunt selenium_test` to run integration tests
+5. Run `grunt show` to check module integration with the skeleton application 
+2. Run `webino build` to build the module
+2. Run `webino phpunit` to run PHPUnit tests
+4. Run `webino test` to run test and analyze
+5. Run `webino selenium_test` to run integration tests
   - *OPTIONAL: To specify the testing URI set the uri option, e.g. `grunt selenium_test -uri http://example.com/`*
   - *NOTE: Selenium server will be started/stopped automatically, assuming `/etc/init.d/selenium` is available to run.*
 
