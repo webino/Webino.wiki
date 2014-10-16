@@ -1,29 +1,4 @@
-Webino Development Kit uses Grunt task runner for development automation.
 
-## Features
-
-- The `webino` command line tool
-- Easy module development setup
-- Building, testing and analyzing modules
-- [TODO] Easy application development setup
-- [TODO] Generating and publishing modules, applications
-- [TODO] Building and testing aplications
-
-## Requirements
-
-- [PHP 5.5](http://php.net/)
-- [PSR-2 coding style](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-2-coding-style-guide.md)
-- [Linux](http://www.ubuntu.com/download)
-- [NPM](https://npmjs.org/)
-- [Node.js](http://nodejs.org/)
-- [Grunt](http://gruntjs.com/)
-- [Selenium](http://www.seleniumhq.org/)
-- [HtmlUnit](http://htmlunit.sourceforge.net/)
-- [NetBeans](https://netbeans.org/downloads/) (recommended)
-- [Web browser](https://www.google.com/intl/sk/chrome/browser/) (recommended)
-- [MySQL](http://www.mysql.com/)
-- [Apache](http://www.apache.org/) (recommended)
-- `/var/www/public/` as a localhost web server root directory, by default
 
 ## Prerequisites
 
@@ -31,14 +6,7 @@ It's required to have installed the Webino Development Kit, globally.
 
 - To install development toolkit, run `sudo npm install webino-devkit -g`
 
-Installation of a toolkit will:
-
-- add the `webino` CLI command
-- create Webino development workspace directories
-
-### Configure toolkit
-
-Edit `~/.webino.json` configuration.
+[Learn more about webino-devkit installation](How-to-install-webino-devkit)
 
 ## Module setup 
 
@@ -46,7 +14,7 @@ Setting up the development environment for a module.
 
 ### Automatic
 
-1. Run `webino mod -name WebinoExample`, replace 'WebinoExample' with required module name.
+1. Run `webino mod -name WebinoExample`, replace "WebinoExample" with required module name.
 
 ### Manual
 
@@ -62,7 +30,6 @@ Setting up the development environment for a module.
 ## Testing
 
 1. Go to module directory
-
 - Run `grunt show` to check module integration with the skeleton application 
 - Run `webino phpunit` to run PHPUnit tests
 - Run `webino test` to run test and analyze
@@ -72,13 +39,80 @@ Setting up the development environment for a module.
 
 ## More informations
 
-### Workspace directories
+Installation of a toolkit will:
 
-Webino development workspace directories:
+- add the `webino` CLI command
+- install PHP composer dependencies
+- create Webino development workspace directories
 
-    /var/www/public/webino/
-        modules/
-            WebinoExample/
-        sites/
-            example.tld/
+### Requirements
 
+- [PHP 5.5](http://php.net/)
+- [PSR-2 coding style](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-2-coding-style-guide.md)
+- [Linux](http://www.ubuntu.com/download)
+- [Selenium](http://www.seleniumhq.org/)
+- [NetBeans](https://netbeans.org/downloads/) (recommended)
+- [Web browser](https://www.google.com/intl/sk/chrome/browser/) (recommended)
+- [MySQL](http://www.mysql.com/)
+- [Apache](http://www.apache.org/) (recommended)
+- `/var/www/public/` as a localhost web server root directory, by default
+
+### Directory stricture
+
+TODO
+
+```
+  ._api/
+  ._log/
+  ._test/
+    ZendSkeletonApplication/
+  bin/
+    definition_generator.php
+  config/
+    module.config.php
+  data/
+    di/
+      definition.php
+  inc/
+    functions.php
+  nbproject/
+    project.properties
+    project.xml
+  src/
+    WebinoExample/
+      Module.php
+  tests/
+    functional/
+      AppTest.php
+    resources/
+      config/
+        application.config.php
+        module.config.php
+      src/
+        Application/
+            Controller/
+              IndexController.php
+      view/
+        application/
+          index
+      init_autoloader.php
+    selenium/
+      WebinoExample/
+        HomeTest.php
+      bootstrap.php
+      phpunit.xml
+    WebinoExample/
+    bootstrap.php
+    phpunit.xml
+  vendor/
+  .gitignore
+  composer.json
+  Gruntfile.js
+  LICENSE
+  Module.php
+  package.json
+  phpdoc.xml
+  pre-commit
+  README
+```
+  
