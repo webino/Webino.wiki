@@ -4,9 +4,10 @@ Webino Development Kit uses Grunt task runner for development automation.
 
 - The `webino` command line tool
 - Easy module development setup
-- Building, testing, analyzing modules
-- [TODO] Generating & publishing modules, applications
-- [TODO] Building & testing aplications
+- Building, testing and analyzing modules
+- [TODO] Easy application development setup
+- [TODO] Generating and publishing modules, applications
+- [TODO] Building and testing aplications
 
 ## Requirements
 
