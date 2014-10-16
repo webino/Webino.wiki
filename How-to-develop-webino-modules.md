@@ -2,6 +2,7 @@ Webino Development Kit uses Grunt task runner for development automation.
 
 ## Requirements
 
+- [PHP 5.5](http://php.net/)
 - [PSR-2 coding style](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-2-coding-style-guide.md)
 - [Linux](http://www.ubuntu.com/download)
 - [NPM](https://npmjs.org/)
@@ -10,6 +11,9 @@ Webino Development Kit uses Grunt task runner for development automation.
 - [HtmlUnit](http://htmlunit.sourceforge.net/)
 - [NetBeans](https://netbeans.org/downloads/) (recommended)
 - [Web browser](https://www.google.com/intl/sk/chrome/browser/) (recommended)
+- [MySQL](http://www.mysql.com/)
+- [Apache](http://www.apache.org/) (recommended)
+- `/var/www/public/` as a localhost web server root directory, by default
 
 ## Prerequisites
 
