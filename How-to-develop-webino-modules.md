@@ -22,7 +22,7 @@ It's required to have installed the Webino Development Kit, globally.
 Setting up the development environment of a module.
 
 1. Run `cd /var/www/webino/modules` to go into Webino modules directory
-2. Clone this repository and go to its directory
+2. Clone required module repository and go to its directory
 3. Run `webino init`
 
 ## Testing
