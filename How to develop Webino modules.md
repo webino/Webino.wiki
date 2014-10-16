@@ -46,13 +46,13 @@ Setting up the development environment for a module.
 ### Manual
 
 1. Run `cd /var/www/public/webino/modules` to go into modules directory
-2. Clone required module repository and go to its directory
-3. Run `webino init`
+- Clone required module repository and go to its directory
+- Run `webino init`
 
 ## Building
 
 1. Go to module directory
-2. Run `webino build` to build the module
+- Run `webino build` to build the module
 
 ## Testing
 
