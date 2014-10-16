@@ -15,7 +15,7 @@ Webino Development Kit uses Grunt task runner for development automation.
 - [PSR-2 coding style](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-2-coding-style-guide.md)
 - [Linux](http://www.ubuntu.com/download)
 - [NPM](https://npmjs.org/)
-- [NODE.JS](http://nodejs.org/)
+- [Node.js](http://nodejs.org/)
 - [Selenium](http://www.seleniumhq.org/)
 - [HtmlUnit](http://htmlunit.sourceforge.net/)
 - [NetBeans](https://netbeans.org/downloads/) (recommended)
