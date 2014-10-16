@@ -1,4 +1,3 @@
-
 ## Prerequisites
 
 It's required to have installed the Webino Development Kit, globally.
@@ -56,7 +55,7 @@ Installation of a toolkit will:
 - [Apache](http://www.apache.org/) (recommended)
 - `/var/www/public/` as a localhost web server root directory, by default
 
-### Directory stricture
+### Directory structure
 
 TODO
 
