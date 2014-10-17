@@ -112,5 +112,5 @@ Documenter config --------------- phpdoc.xml
 VCS pre-commit hook ------------- pre-commit
                                   README
 ```
-*NOTE: Replace "WebinoExample" with your namespace.*
+*NOTE: Replace "WebinoExample" with your namespace.* <br />
 *NOTE: Directory names starting with "._" are excluded from VCS.*
