@@ -57,61 +57,59 @@ Installation of a toolkit will:
 
 ### Directory structure
 
-TODO
-
 ```
-  ._api/
-  ._log/
-  ._test/
-    ZendSkeletonApplication/
-  bin/
-    definition_generator.php
-  config/
-    module.config.php
-  data/
-    di/
-      definition.php
-  inc/
-    functions.php
-  nbproject/
-    project.properties
-    project.xml
-  src/
-    WebinoExample/
-      Module.php
-  tests/
-    functional/
-      AppTest.php
-    resources/
-      config/
-        application.config.php
-        module.config.php
-      src/
-        Application/
-            Controller/
-              IndexController.php
-      view/
-        application/
-          index/
-            layout.html
-      init_autoloader.php
-    selenium/
-      WebinoExample/
-        HomeTest.php
-      bootstrap.php
-      phpunit.xml
-    WebinoExample/
-    bootstrap.php
-    phpunit.xml
-  vendor/
-  .gitignore
-  composer.json
-  Gruntfile.js
-  LICENSE
-  Module.php
-  package.json
-  phpdoc.xml
-  pre-commit
-  README
+Builded API documentation --------------------- ._api/
+Build logs ------------------------------------ ._log/
+Testing environment --------------------------- ._test/
+Testing application ----------------------------- ZendSkeletonApplication/
+Module CLI tools ------------------------------ bin/
+Dependency injection definition generator ----- definition_generator.php
+Module configuration -------------------------- config/
+                                                  module.config.php
+Module data assets ---------------------------- data/
+Generated dependency injection definitions ----- di/
+                                                    definition.php
+PHP files to include -------------------------- inc/
+                                                  functions.php
+NetBeans SDK project properties --------------- nbproject/
+                                                  project.properties
+                                                  project.xml
+Module PHP source ----------------------------- src/
+                                                  WebinoExample/
+Module main class --------------------------------- Module.php
+Module tests ---------------------------------- tests/
+Functional tests -------------------------------- functional/
+                                                    AppTest.php
+Module tests resources -------------------------- resources/
+Module test configuration ------------------------- config/
+Testing application configuration ------------------- application.config.php
+Module test configuration --------------------------- module.config.php
+Test assets PHP source --------------------------- src/
+                                                      Application/
+                                                          Controller/
+Testing application index controller ---------------------- IndexController.php
+Module test view templates ------------------------ view/
+                                                      application/
+                                                        index/
+                                                          layout.html
+Testing application autoloader -------------------- init_autoloader.php
+Integration tests ------------------------------- selenium/
+                                                    WebinoExample/
+                                                      HomeTest.php
+                                                    bootstrap.php
+                                                    phpunit.xml
+Unit tests -------------------------------------- WebinoExample/
+                                                  bootstrap.php
+                                                  phpunit.xml
+Third-party libraries ----------------------- vendor/
+                                                .gitignore
+Package dependency configuration -------------- composer.json
+Automation tool file -------------------------- Gruntfile.js
+                                                LICENSE
+Standard module file -------------------------- Module.php
+Automation tool configuration ----------------- package.json
+Documentor configuration ---------------------- phpdoc.xml
+VCS pre-commit hook --------------------------- pre-commit
+                                                README
 ```
 *NOTE: Replace "WebinoExample" with your namespace*
