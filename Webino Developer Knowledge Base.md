@@ -3,7 +3,7 @@ This is the place where you can learn how to develop web applications with Webin
 ## Setup development environment
 Before any programming it's necessary, that you have configured your development environment properly.
 
-1. [How to install webino devkit](How-to-install-webino-devkit)
+1. [How to install webino-devkit](How-to-install-webino-devkit)
 - [How to use webino-devkit](How-to-use-webino-devkit)
 
 ## Learn how to develop
