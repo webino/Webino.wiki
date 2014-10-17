@@ -68,7 +68,7 @@ Module config ------------------- config/
                                     module.config.php
 Module data assets -------------- data/
 Generated DI definitions -------- di/
-                                      definition.php
+                                    definition.php
 PHP files to include ------------ inc/
                                     functions.php
 NetBeans IDE settings ----------- nbproject/
@@ -84,10 +84,10 @@ Module tests resources ------------ resources/
 Module test config ------------------ config/
 Testing app config -------------------- application.config.php
 Module test config -------------------- module.config.php
-Test assets PHP source ------------- src/
+Test assets PHP source -------------- src/
                                         Application/
-                                            Controller/
-Testing app index controller----------------- IndexController.php
+                                          Controller/
+Testing app index controller--------------- IndexController.php
 Module test view templates ---------- view/
                                         application/
                                           index/
