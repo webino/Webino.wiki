@@ -13,9 +13,13 @@ Setting up the development environment for a module.
 
 ### Automatic
 
+Useful when you want to develop your Webino modules instantly.
+
 1. Run `webino mod -name WebinoExample`, replace "WebinoExample" with required module name.
 
 ### Semi-automatic
+
+Useful when you want to initialize cloned module repository.
 
 1. Run `cd /var/www/public/webino/modules` to go into modules directory
 - Clone required module repository and go to its directory
@@ -23,10 +27,16 @@ Setting up the development environment for a module.
 
 ## Building
 
+Build of a module goes through all routine tasks needed before a release.
+
 1. Go to module directory
 - Run `webino build` to build the module
 
+*NOTE: Ideal for continuous integration.*
+
 ## Testing
+
+Run following tasks as you wish to validate your module.
 
 1. Go to module directory
 - Run `webino show` to check module integration with the skeleton application 
