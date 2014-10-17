@@ -83,7 +83,7 @@ Functional tests ------------------ functional/
 Module tests resources ------------ resources/
 Module test config ------------------ config/
 Testing app config -------------------- application.config.php
-Module test confi -------------------- module.config.php
+Module test config -------------------- module.config.php
 Test assets PHP source ------------- src/
                                         Application/
                                             Controller/
@@ -112,4 +112,5 @@ Documenter config --------------- phpdoc.xml
 VCS pre-commit hook ------------- pre-commit
                                   README
 ```
-*NOTE: Replace "WebinoExample" with your namespace*
+*NOTE: Replace "WebinoExample" with your namespace.*
+*NOTE: Directory names starting with "._" are excluded from VCS.*
