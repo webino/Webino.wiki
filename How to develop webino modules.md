@@ -92,7 +92,8 @@ TODO
               IndexController.php
       view/
         application/
-          index
+          index/
+            layout.html
       init_autoloader.php
     selenium/
       WebinoExample/
@@ -113,4 +114,4 @@ TODO
   pre-commit
   README
 ```
-  
+*NOTE: Replace "WebinoExample" with your namespace*
