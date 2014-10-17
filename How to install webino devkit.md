@@ -12,7 +12,7 @@ Webino Development Kit (webino-devkit) is an automation tool to accelerate the d
 
 ## Installation
 
-It's required to have installed the Webino Development Kit, globally.
+It's required to install the Webino Development Kit, globally.
 
 - To install development toolkit, run `sudo npm install webino-devkit -g`
 
