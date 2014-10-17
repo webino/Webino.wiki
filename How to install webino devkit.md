@@ -20,6 +20,12 @@ It's required to install the Webino Development Kit globally.
 
 Edit `~/.webino.json` configuration.
 
+## Usage
+
+Webino Development Kit is used as a `webino` command line tool.
+
+[Learn more about webino-devkit usage](How-to-use-webino-devkit)
+
 ## Requirements
 
 - [PHP 5.5](http://php.net/)
