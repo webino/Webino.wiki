@@ -9,19 +9,25 @@ If you are new to Webino, maybe you should go learn some other technologies firs
 - Zend Framework 2
 - Linux OS, all examples are tested on at least Ubuntu 14.04
 - Working with command line
-- Writing and running PHP code
+- Writing and running PHP code, OOP style
+- Using Composer, dependency manager for PHP
 - Writing and CSS3, HTML5 and Javascript code
 - Working with XML, using XPATH
 - Configuring web server
 - Working with MySQL database
 - Working with Git source control
 - Testing with PHPUnit and Selenium WebDriver
+- Using NPM, something about Node.js
 - Willingness to obey the coding style
+- Working with SSH
+- Continuous integration
 
 *NOTE: If you want to develop on other *nix OS than Linux, please try it and in case of troubles contact us.*
 
 *NOTE: If you are developing web applications for Linux server on Windows OS, we encourage at least to install some kind of Virtual Machine with Linux on it.*
 
 ## Continue on
+
+Do you believe that you already know it enough?
 
 [[How to install webino devkit]]
