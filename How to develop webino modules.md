@@ -89,6 +89,9 @@ Module tests resources ------------ resources/
 Module test config ------------------ config/
 Testing app config -------------------- application.config.php
 Module test config -------------------- module.config.php
+                                      data/
+Test resources DI definitions --------- di/
+                                          definition.php
 Test assets PHP source -------------- src/
                                         Application/
                                           Controller/
