@@ -4,7 +4,7 @@ It's required to have installed the Webino Development Kit, globally.
 
 - To install development toolkit, run `sudo npm install webino-devkit -g`
 
-[Learn more about webino-devkit installation](How-to-install-webino-devkit)
+[Learn more about webino devkit installation](How-to-install-webino-devkit)
 
 ## Toolkit usage
 
