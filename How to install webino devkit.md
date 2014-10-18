@@ -20,6 +20,8 @@ It's required to install the Webino Development Kit globally.
 
 Edit `~/.webino.json` configuration.
 
+TODO configuration description
+
 ## Usage
 
 Webino Development Kit is used as a `webino` command line tool.
