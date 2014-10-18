@@ -1,6 +1,6 @@
 ## Webino for novices
 
-First of, I like the idea that everybody can write a web application. But it's not like that. If it is to be professional, you have to know a lot.
+*First of, I like the idea that everybody can write a web application. But it's not like that. If it is to be professional, you have to know a lot.*
 
 If you are new to Webino, maybe you should go learn some other technologies first.
 
