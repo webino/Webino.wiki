@@ -1,5 +1,7 @@
 ## Webino for novices
 
+If you are new to Webino, maybe you should go learn some other technologies first.
+
 **This manual assumes that you know something about following:**
 
 - Zend Framework 2
@@ -12,5 +14,10 @@
 - Testing with PHPUnit and Selenium WebDriver
 - Willingness to obey the coding style
 
-*NOTE: If you want to develop on other *nix OS than Linux, please try it and in case of troubles contact us.* <br />
+*NOTE: If you want to develop on other *nix OS than Linux, please try it and in case of troubles contact us.*
+
 *NOTE: If you are developing web applications for Linux server on Windows OS, we encourage at least to install some kind of Virtual Machine with Linux on it.*
+
+## Continue on
+
+[[How to install webino devkit]]
