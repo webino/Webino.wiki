@@ -11,7 +11,7 @@ If you are new to Webino, maybe you should go learn some other technologies firs
 - Working with command line
 - Writing and running PHP code, OOP style
 - Using Composer, dependency manager for PHP
-- Writing and CSS3, HTML5 and Javascript code
+- Writing CSS3, HTML5 and Javascript code
 - Working with XML, using XPATH
 - Configuring web server
 - Working with MySQL database
