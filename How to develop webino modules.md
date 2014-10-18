@@ -54,6 +54,7 @@ Run following tasks as you wish to validate your module.
 - [PSR-2 coding style](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-2-coding-style-guide.md)
 - [Linux](http://www.ubuntu.com/download)
 - [Selenium](http://www.seleniumhq.org/)
+- [Allure](https://github.com/allure-framework)
 - [NetBeans](https://netbeans.org/downloads/) (recommended)
 - [Web browser](https://www.google.com/intl/sk/chrome/browser/) (recommended)
 - [MySQL](http://www.mysql.com/)
