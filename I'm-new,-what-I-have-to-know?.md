@@ -18,9 +18,12 @@ If you are new to Webino, maybe you should go learn some other technologies firs
 - Working with Git source control
 - Testing with PHPUnit and Selenium WebDriver
 - Using NPM, something about Node.js
+- Automation with Grunt
 - Willingness to obey the coding style
 - Working with SSH
 - Continuous integration
+
+Some of the technologies are not so important for high level use cases than others, but it's your advantage to know them.
 
 *NOTE: If you want to develop on other *nix OS than Linux, please try it and in case of troubles contact us.*
 
