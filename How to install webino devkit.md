@@ -24,7 +24,7 @@ Edit `~/.webino.json` configuration.
 
 Webino Development Kit is used as a `webino` command line tool.
 
-[Learn more about webino-devkit usage](How-to-use-webino-devkit)
+[Learn more about webino devkit usage](How-to-use-webino-devkit)
 
 ## Requirements
 
