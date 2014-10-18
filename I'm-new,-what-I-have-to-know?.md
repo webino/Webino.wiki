@@ -28,6 +28,6 @@ If you are new to Webino, maybe you should go learn some other technologies firs
 
 ## Continue on
 
-Do you believe that you already know it enough?
+Do you really believe that you already know it enough?
 
 [[How to install webino devkit]]
