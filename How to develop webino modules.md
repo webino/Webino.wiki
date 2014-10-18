@@ -48,12 +48,6 @@ Run following tasks as you wish to validate your module.
 
 ## More informations
 
-Installation of a toolkit will:
-
-- add the `webino` CLI command
-- install PHP composer dependencies
-- create Webino development workspace directories
-
 ### Requirements
 
 - [PHP 5.5](http://php.net/)
