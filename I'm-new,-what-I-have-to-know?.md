@@ -8,6 +8,8 @@ If you are new to Webino, maybe you should go learn some other technologies firs
 - Linux OS, all examples are tested on at least Ubuntu 14.04
 - Working with command line
 - Writing and running PHP code
+- Writing and CSS3, HTML5 and Javascript code
+- Working with XML, using XPATH
 - Configuring web server
 - Working with MySQL database
 - Working with Git source control
