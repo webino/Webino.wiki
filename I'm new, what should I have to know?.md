@@ -22,6 +22,7 @@ If you are new to Webino, maybe you should go learn some other technologies firs
 - Willingness to obey the coding style
 - Working with SSH
 - Continuous integration
+- Allure test report framework
 
 Some of the technologies are not so important for high level use cases than others, but it's your advantage to know them.
 
