@@ -40,6 +40,12 @@ Webino Development Kit is used as a `webino` command line tool.
 
 ## More informations
 
+Installation of a toolkit will:
+
+- add the `webino` CLI command
+- install PHP composer dependencies
+- create Webino development workspace directories
+
 ### Workspace directories
 
 Webino development workspace directories:
