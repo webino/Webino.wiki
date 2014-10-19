@@ -87,7 +87,7 @@ Module tests -------------------- tests/
 Functional tests ------------------ functional/
                                       AppTest.php
 Module tests resources ------------ resources/
-Module test config ------------------ config/
+Module test configs ----------------- config/
 Testing app config -------------------- application.config.php
 Module test config -------------------- module.config.php
                                       data/
