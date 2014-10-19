@@ -52,8 +52,10 @@ Installation of a toolkit will:
 
 Webino development workspace directories:
 
-    /var/www/public/webino/
-        modules/
-            WebinoExample/
-        sites/
-            example.tld/
+```
+/var/www/public/webino/
+  modules/
+    WebinoExample/
+      sites/
+        example.tld/
+```
