@@ -28,7 +28,7 @@ Some of the technologies are not so important for high level use cases than othe
 
 *NOTE: If you want to develop on other *nix OS than Linux, please try it and in case of troubles contact us.*
 
-*NOTE: If you are developing web applications for Linux server on Windows OS, we encourage at least to install some kind of Virtual Machine with Linux on it.*
+*NOTE: If you are developing web applications for Linux server on Windows OS, we encourage yout at least to install some kind of a Virtual Machine with Linux on it.*
 
 ## Continue on
 
