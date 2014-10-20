@@ -49,12 +49,6 @@ LoadModule suexec_module modules/mod_suexec.so
 ' > /etc/apache2/mods-enabled.conf && \
 echo 'Installing vendor config...' && \
 echo '# Webino, s. r. o.
-ServerName webino.sk
-ServerAdmin info@webino.sk
-Header set X-Powered-By "Webino, s. r. o. (www.webino.sk)"
-<DirectoryMatch "^/.*/\#system">
-    RedirectMatch 404 .*
-</DirectoryMatch>
 Include /etc/apache2/conf.d/
 IncludeOptional /srv/*/vhost.conf
 ' > /etc/apache2/webino.conf && \
