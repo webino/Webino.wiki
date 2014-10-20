@@ -8,7 +8,7 @@
   - [Apache](PHP-environment-installation#install-web-server)
   - [PHP](PHP-environment-installation#install-php)
   - [MySQL](PHP-environment-installation#install-mysql-database)
-  - [PHPUnit](PHP-environment-installation#phpunit)
+  - [PHPUnit](PHP-environment-installation#install-phpunit)
 - [Webino devkit](How to install webino devkit)
 
 **How to develop**
