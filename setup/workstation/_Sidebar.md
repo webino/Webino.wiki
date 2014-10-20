@@ -1,5 +1,5 @@
 **Prerequisites**
-- [Information for novices](I'm-new-what-should-I-have-to-know?)
+- [[Information for novices]]
 
 **How to install**
 - [Operating system](Operating system installation)
