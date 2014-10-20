@@ -59,7 +59,7 @@ git clone https://github.com/webino/Webino4NetBeans.git && \
 netbeans Webino4NetBeans
 ```
 
-Install editor protocol handler, the "open by click from web-browser" feature:
+Install editor protocol handler, the **open source by click from web-browser** feature:
 
 ```
 echo 'Installing one-click file open from web browser debugger...' && \
