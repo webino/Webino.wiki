@@ -156,3 +156,25 @@ xdebug.max_nesting_level = 200
 ' > /etc/php5/conf.d/dev.ini && \
 apachectl restart
 </pre>
+
+### Install MySQL database
+
+```
+sudo -i && \
+echo "MySQL root password: " && \
+read rootpwd && \
+echo "MySQL client password: " && \
+read clientpwd && \
+apt-get install -y mysql-server mysql-client && \
+echo "[client]
+user     = root
+password = $rootpwd
+" > /root/.my.cnf && \
+echo "[client]
+user     = dbclient
+password = $clientpwd
+" > /var/www/.my.cnf && chown www-data:www-data /var/www/.my.cnf && \
+mysql -e "CREATE USER 'dbclient'@'localhost' IDENTIFIED BY '$clientpwd'; \
+GRANT CREATE ROUTINE, CREATE TEMPORARY TABLES, LOCK TABLES, ALTER, CREATE, CREATE VIEW, DELETE, DROP, INDEX, INSERT, REFERENCES, SELECT, SHOW VIEW, TRIGGER, \
+UPDATE, ALTER ROUTINE, EXECUTE, SUPER ON *.* TO 'dbclient'@'localhost';"
+```
