@@ -189,7 +189,11 @@ wget http://downloads.sourceforge.net/adminer/adminer-4.1.0-mysql-en.php -O admi
 
 ### Setup testing
 
+We want to ensure a quality software products, testing is a must do.
+
 #### PHPUnit skeleton generator
+
+It helps us to generate unit-test classes automatically.
 
 ```
 sudo pear config-set auto_discover 1
@@ -198,7 +202,7 @@ sudo pear install pear.phpunit.de/PHPUnit_SkeletonGenerator
 
 #### Selenium Server
 
-Web Browser Automation.
+Web browser automation for integration testing.
 
 ```
 echo 'Installing Selenium...' && \
@@ -209,6 +213,8 @@ sudo chmod +x /etc/init.d/selenium
 ```
 
 #### Code analysis tools
+
+Some tools to ensure professional coding style.
 
 ```
 sudo pear config-set auto_discover 1 && \
