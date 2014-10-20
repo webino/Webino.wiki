@@ -1,4 +1,4 @@
-## Development tools installation
+#### [[HOME]] / [[Workstation prerequisites]] / Development tools installation
 
 Install [npm](https://www.npmjs.org/) and [Grunt CLI](https://github.com/gruntjs/grunt-cli), **SSHFS**, [Git](http://git-scm.com/), [git-flow](https://github.com/nvie/gitflow), [Graphviz](http://www.graphviz.org/) ...
 
