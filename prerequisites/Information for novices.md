@@ -12,7 +12,7 @@ If you are new to Webino, maybe you should go learn some other technologies firs
 - Writing and running [PHP](http://php.net/) code, [OOP](http://sourcemaking.com/) style
 - Using [Composer](https://getcomposer.org/), dependency manager for PHP
 - Writing [CSS3](http://www.w3schools.com/css/css3_intro.asp), [HTML5](http://www.w3schools.com/html/html5_intro.asp) and [Javascript](http://www.w3schools.com/js/) code
-- Working with [XML](http://www.w3schools.com/xml/), using [XPath(http://www.w3schools.com/xpath/)
+- Working with [XML](http://www.w3schools.com/xml/), using [XPath](http://www.w3schools.com/xpath/)
 - Configuring [web server](http://www.apache.org/)
 - Working with [MySQL](http://www.mysql.com/products/community/) database
 - Working with [Git](http://git-scm.com/) source version control system
