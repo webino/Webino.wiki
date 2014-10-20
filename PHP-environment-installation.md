@@ -186,3 +186,12 @@ echo 'Installing DB admin utility...' && \
 sudo su - www-data -c "cd /var/www/public/tools && \
 wget http://downloads.sourceforge.net/adminer/adminer-4.1.0-mysql-en.php -O adminer.php"
 ```
+
+### Install PHPUnit
+
+PHPUnit skeleton generator.
+
+```
+sudo pear config-set auto_discover 1
+sudo pear install pear.phpunit.de/PHPUnit_SkeletonGenerator
+```
