@@ -1,4 +1,4 @@
-## PHP environment installation
+#### [[HOME]] / [[Workstation prerequisites]] / PHP environment installation
 
 Setup LAMP development environment.
 
