@@ -32,6 +32,7 @@ end script
 mkdir -p /var/www/public && chown www-data:www-data /var/www -R && \
 apachectl start
 ```
+*NOTE: You should change the version to download the latest Apache.*
 
 ### Configure Web Server
 
@@ -115,6 +116,7 @@ extension=imagick.so
 ' > /etc/php5/php-cli.ini && \
 apachectl restart
 ```
+*NOTE: You should change the version to download the latest PHP 5.5.*
 
 #### Install useful PHP extensions
 
@@ -124,6 +126,7 @@ apachectl restart
 sudo pecl install channel://pecl.php.net/xhprof-0.9.4 && \
 sudo pecl install xdebug
 ```
+*NOTE: You should change the version to download the latest Xhprof.*
 
 #### Configure PHP development environment
 
@@ -186,6 +189,7 @@ echo 'Installing DB admin utility...' && \
 sudo su - www-data -c "cd /var/www/public/tools && \
 wget http://downloads.sourceforge.net/adminer/adminer-4.1.0-mysql-en.php -O adminer.php"
 ```
+*NOTE: You should change the version to download the latest Adminer.*
 
 ### Setup testing
 
@@ -211,6 +215,7 @@ sudo wget http://selenium-release.storage.googleapis.com/2.42/selenium-server-st
 sudo wget https://gist.githubusercontent.com/bacinsky/0008e490ac1e035b51cc/raw/328f6c9ee945d1ca5b46b745e4577be605064057/selenium -O /etc/init.d/selenium && \
 sudo chmod +x /etc/init.d/selenium
 ```
+*NOTE: You should change the version to download the latest Selenium Server.*
 
 #### Code analysis tools
 
@@ -224,3 +229,4 @@ sudo pear install phpmd/PHP_PMD-1.5.0 && \
 sudo wget http://get.sensiolabs.org/php-cs-fixer.phar -O /usr/local/bin/php-cs-fixer && \
 sudo chmod a+x /usr/local/bin/php-cs-fixer
 ```
+*NOTE: You should change the version to download the latest tool.*
