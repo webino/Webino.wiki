@@ -4,7 +4,7 @@ This is the place where you can learn how to develop web applications with Webin
 
 ## Prerequisites
 
-Professional web application development isn't so much for amateurs, so there are some technologies you have to know. In case of rookies please read [[I'm new, what should I have to know?]]
+Professional web application development isn't so much for amateurs, so there are some technologies you have to know. In case that you are a rookie, please read [I'm new, what should I have to know?](Information-for-novices)
 
 ## Setup development environment
 Before any programming it's necessary, that you have configured your development environment properly.
