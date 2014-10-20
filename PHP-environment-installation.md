@@ -155,7 +155,7 @@ phar.readonly = Off
 xdebug.max_nesting_level = 200
 ' > /etc/php5/conf.d/dev.ini && \
 apachectl restart
-</pre>
+```
 
 ### Install MySQL database
 
@@ -177,4 +177,12 @@ password = $clientpwd
 mysql -e "CREATE USER 'dbclient'@'localhost' IDENTIFIED BY '$clientpwd'; \
 GRANT CREATE ROUTINE, CREATE TEMPORARY TABLES, LOCK TABLES, ALTER, CREATE, CREATE VIEW, DELETE, DROP, INDEX, INSERT, REFERENCES, SELECT, SHOW VIEW, TRIGGER, \
 UPDATE, ALTER ROUTINE, EXECUTE, SUPER ON *.* TO 'dbclient'@'localhost';"
+```
+
+Post-configuration and installation of a [database admin tool](http://www.adminer.org/).
+
+```
+echo 'Installing DB admin utility...' && \
+sudo su - www-data -c "cd /var/www/public/tools && \
+wget http://downloads.sourceforge.net/adminer/adminer-4.1.0-mysql-en.php -O adminer.php"
 ```
