@@ -62,3 +62,97 @@ CustomLog /var/log/apache2/access.log combined
 ' > /etc/apache2/conf.d/custom.conf && \
 apachectl start
 ```
+
+### Install PHP
+
+We'll build PHP from source.
+
+```
+sudo -i && \
+apt-get install -y libgvc6 libcurl4-openssl-dev pkg-config libpspell-dev libicu-dev libmagickwand-dev libmcrypt-dev libxslt-dev && \
+cd ~/Downloads && \
+wget ftp://ftp.cac.washington.edu/imap/imap-2007f.tar.gz -O imap-2007f.tar.gz && tar xvf imap-2007f.tar.gz && rm imap-2007f.tar.gz && \
+cd imap-2007f && make  slx SSLINCLUDE=/usr/include/openssl EXTRACFLAGS=-fPIC && \
+mkdir lib && mkdir include && \
+cp c-client/*.c lib/ && cp c-client/*.h include/ && cp c-client/c-client.a lib/libc-client.a && cp . /usr/local/imap-2007f -R && \
+cd /root/downloads && \
+wget http://cz1.php.net/get/php-5.5.13.tar.gz/from/this/mirror -O php.tar.gz && tar xvf php.tar.gz && rm php.tar.gz && mv php-5.5.13 php && \
+cd php && ./configure --with-config-file-path=/etc/php5 --with-config-file-scan-dir=/etc/php5/conf.d --with-apxs2=/usr/bin/apxs --enable-cli --with-mysql --with-pdo-mysql \
+--with-mysqli --with-pear --with-openssl --with-iconv --with-xsl=usr --with-curl --enable-mbstring --enable-exif --with-zlib --with-zlib-dir --with-gd --with-jpeg-dir=/usr/lib \
+--with-gettext --enable-gd-native-ttf --with-freetype-dir --with-mhash --enable-ftp --with-pspell --with-mcrypt --enable-calendar --enable-pcntl --enable-soap --enable-sockets \
+--enable-wddx --enable-zip --with-imap=/usr/local/imap-2007f --with-kerberos --with-imap-ssl --enable-bcmath && \
+make && make install && \
+mkdir -p /etc/php5 && mkdir -p /etc/php5/conf.d && \
+cp ./php.ini-production /etc/php5/php.ini && \
+pear config-set php_ini /etc/php5/php.ini && pecl config-set php_ini /etc/php5/php.ini && \
+echo '
+max_execution_time = 1000
+max_input_time = 1000
+memory_limit = 512M
+error_log = /var/log/php5_error.log
+post_max_size = 500M
+upload_max_filesize = 500M
+date.timezone = Europe/Bratislava
+pdo_mysql.default_socket = /var/run/mysqld/mysqld.sock
+mysql.default_socket = /var/run/mysqld/mysqld.sock
+mysqli.default_socket = /var/run/mysqld/mysqld.sock
+session.save_path = /tmp
+' > /etc/php5/conf.d/custom.ini && \
+printf "\n" | pecl install imagick intl memcache && \
+echo '<IfModule mod_php5.c>
+    DirectoryIndex index.php
+    <FilesMatch "\.ph(p3?|tml)$">
+        SetHandler application/x-httpd-php
+    </FilesMatch>
+    <FilesMatch "\.phps$">
+        SetHandler application/x-httpd-php-source
+    </FilesMatch>
+</IfModule>
+' > /etc/apache2/conf.d/php5.conf && \
+echo 'Setting php-cli.ini...' && \
+echo 'extension=intl.so
+extension=imagick.so
+' > /etc/php5/php-cli.ini && \
+apachectl restart
+```
+
+#### Install useful PHP extensions
+
+[Xhprof](http://php.net/manual/en/book.xhprof.php), [Xdebug](http://xdebug.org/).
+
+```
+sudo pecl install channel://pecl.php.net/xhprof-0.9.4 && \
+sudo pecl install xdebug
+```
+
+#### Configure PHP development environment
+
+```
+sudo -i && \
+mkdir -p /var/www/public/tools && \
+echo '<?php
+phpinfo();
+' > /var/www/public/tools/info.php && \
+chown www-data:www-data /var/www/public/tools -R && \
+sed -i 's~</VirtualHost>~\
+    # Development Environment Config\
+    DocumentRoot /var/www/public\
+    <Directory /var/www/public>\
+        AllowOverride all
+        Require all granted\
+        Order Deny,Allow\
+        Deny from all\
+        Allow from localhost\
+    </Directory>\
+</VirtualHost>~' /etc/apache2/conf.d/custom.conf && \
+echo '; Development environment configuration
+expose_php = On
+display_errors = On
+display_startup_errors = On
+error_reporting = E_ALL
+track_errors = On
+phar.readonly = Off
+xdebug.max_nesting_level = 200
+' > /etc/php5/conf.d/dev.ini && \
+apachectl restart
+</pre>
