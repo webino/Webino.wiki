@@ -5,6 +5,10 @@
 - [Operating system](Operating system installation)
 - [Development tools](Development tools installation)
 - [PHP environment](PHP environment installation)
+  - [Apache](PHP-environment-installation#install-web-server)
+  - [PHP](PHP-environment-installation#install-php)
+  - [MySQL](PHP-environment-installation#install-mysql-database)
+  - [PHPUnit](PHP-environment-installation#phpunit)
 - [Webino devkit](How to install webino devkit)
 
 **How to develop**
