@@ -1,4 +1,4 @@
-## Required development tools
+#### [[HOME]] / Workstation prerequisites
 
 Before you can continue further with Webino™, you have to setup some development tools on your machine.
 
