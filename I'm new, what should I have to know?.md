@@ -1,4 +1,4 @@
-## Webino for novices
+#### [[HOME]] / Information for novices
 
 *First of, I like the idea that everybody can write a web application. But it's not like that. If it's to be professional, you have to know a lot.*
 
