@@ -34,4 +34,4 @@ Some of the technologies are not so important for high level use cases than othe
 
 Do you really believe that you already know it enough?
 
-[[How to install webino devkit]]
+[[Workstation prerequisites]]
