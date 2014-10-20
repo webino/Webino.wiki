@@ -16,3 +16,9 @@ Before you can continue further with Webino™, you have to setup some developme
 - [[Operating System installation]]
 - [[Development tools installation]]
 - [[PHP environment installation]]
+
+## Continue on
+
+Now it's time to install some Webino development tools.
+
+[[How to install webino devkit]]
