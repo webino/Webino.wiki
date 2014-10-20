@@ -1,6 +1,6 @@
 #### [[HOME]] / [[Workstation prerequisites]] / PHP environment installation
 
-Setup LAMP development environment.
+Setup your LAMP development environment.
 
 ### Install Web Server
 
