@@ -28,7 +28,7 @@ Some of the technologies are not so important for high level use cases than the 
 
 *NOTE: If you want to develop on other *nix OS than Linux, please try it and in case of troubles contact us.*
 
-*NOTE: If you are developing web applications for Linux server on Windows OS, we encourage yout at least to install some kind of a Virtual Machine with Linux on it.*
+*NOTE: If you are developing web applications for Linux server on Windows OS, we encourage you at least to install some kind of a Virtual Machine with Linux on it. Webino doesn't support other than *nix operating system at this time.*
 
 ## Continue on
 
