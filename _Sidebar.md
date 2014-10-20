@@ -1,4 +1,5 @@
-**Setup development environment**
+**Prerequisites**
+- [Information for novices](I'm-new-what-should-I-have-to-know?)
 
 **Workstation prerequisites**
 - [[Operating system installation]]
