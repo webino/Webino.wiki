@@ -187,11 +187,34 @@ sudo su - www-data -c "cd /var/www/public/tools && \
 wget http://downloads.sourceforge.net/adminer/adminer-4.1.0-mysql-en.php -O adminer.php"
 ```
 
-### Install PHPUnit
+### Setup testing
 
-PHPUnit skeleton generator.
+#### PHPUnit skeleton generator
 
 ```
 sudo pear config-set auto_discover 1
 sudo pear install pear.phpunit.de/PHPUnit_SkeletonGenerator
+```
+
+#### Selenium Server
+
+Web Browser Automation.
+
+```
+echo 'Installing Selenium...' && \
+sudo mkdir /opt/selenium && \
+sudo wget http://selenium-release.storage.googleapis.com/2.42/selenium-server-standalone-2.42.2.jar -O /opt/selenium/selenium-server.jar && \
+sudo wget https://gist.githubusercontent.com/bacinsky/0008e490ac1e035b51cc/raw/328f6c9ee945d1ca5b46b745e4577be605064057/selenium -O /etc/init.d/selenium && \
+sudo chmod +x /etc/init.d/selenium
+```
+
+#### Code analysis tools
+
+```
+sudo pear config-set auto_discover 1 && \
+sudo pear install PHP_CodeSniffer && \
+sudo pear channel-discover pear.phpmd.org && \
+sudo pear install phpmd/PHP_PMD-1.5.0 && \
+sudo wget http://get.sensiolabs.org/php-cs-fixer.phar -O /usr/local/bin/php-cs-fixer && \
+sudo chmod a+x /usr/local/bin/php-cs-fixer
 ```
