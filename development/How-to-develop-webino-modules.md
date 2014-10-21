@@ -5,10 +5,10 @@
 It's required to have installed the Webino Development Kit, globally.
 
 - To install development toolkit, run `sudo npm install webino-devkit -g`
-
-[Learn more about webino devkit installation](How-to-install-webino-devkit) <br />
-[Learn more about webino devkit usage](How-to-use-webino-devkit)
-[Learn more about webino core modules](Webino-core-modules)
+  - [Webino devkit installation](How-to-install-webino-devkit) <br />
+  - [Webino devkit usage](How-to-use-webino-devkit)
+- To understand the basic Webino concepts, you have to know something about its core modules.
+  - [Webino core modules](Webino-core-modules)
 
 ## Module setup 
 
