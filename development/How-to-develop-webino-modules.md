@@ -8,6 +8,7 @@ It's required to have installed the Webino Development Kit, globally.
 
 [Learn more about webino devkit installation](How-to-install-webino-devkit) <br />
 [Learn more about webino devkit usage](How-to-use-webino-devkit)
+[Learn more about webino core modules](Webino-core-modules)
 
 ## Module setup 
 
