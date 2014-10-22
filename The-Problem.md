@@ -1,0 +1,43 @@
+#### [[HOME]] / Webino in theory / The problem
+
+Some problems with making web applications led to creating a Webino™ platform.
+
+Problematic areas
+
+- **HTML templates markup**
+  - *HyperText Markup Language* it's a markup by itself.
+  - It's not required to add another markup to it, eg. Smarty, Twig, etc.
+  - Templates should be dumb, without logic
+  - Old-style markup templating is mixing logic with static
+  - What when we want to reuse logic, but need to change HTML code
+  - What about a little change of a HTML code in another module
+  - The solution is decoupling & Inversion of Control
+  - [WebinoDraw](https://github.com/webino/WebinoDraw) Layout Renderer
+
+- **Everything configurable**
+  - Configuration is a DNA of an application
+  - It's required that configuration of one module could be overridden by another, loaded later.
+  - Configuration configures everything not saved in the database:
+    - System services
+    - System navigation
+    - System access control
+    - Layout rendering
+    - Data services
+    - Data selects
+    - Forms
+    - etc.
+
+- **Modular data models**
+  - What about when one module wants to add a property to the model in another module
+  - When one module need to add a column to the particular select of a model in another module
+  - [WebinoData](https://github.com/webino/WebinoData) Modular Data Services
+
+- **Static is a hell**
+  - Static calls to a method is a hell, really.
+  - Don't use static methods ever. (except in an adapter for some special or legacy code)
+
+## Continue on
+
+If you want to go further, you need to know how Webino works.
+
+[[Webino architecture]]
