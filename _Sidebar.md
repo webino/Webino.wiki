@@ -1,5 +1,6 @@
 **Webino in theory**
 - [[The problem]]
+- [[Architecture]]
 
 **Prerequisites**
 - [[Information for novices]]
