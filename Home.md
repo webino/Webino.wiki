@@ -20,4 +20,4 @@ When development environment and you are ready, it's time to learn how to write 
 - [[How to develop webino applications]]
 
 ## Learn how to release
-When development isn't enough for you, read [how to realease](How-to-realease) webino modules and applications.
+When development isn't enough for you, read [how to release](How-to-realease) webino modules and applications.
