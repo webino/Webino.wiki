@@ -1,4 +1,4 @@
-#### [[HOME]] / How to develop / Webino modules development
+#### [[HOME]] / How to develop / Webino module development
 
 ## Prerequisites
 
