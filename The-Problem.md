@@ -17,7 +17,7 @@ Problematic areas:
 - **Application modularity**
   - Configuration is a DNA of an application
   - It's required that configuration of one module could be overridden by another, loaded later.
-  - Configuration configure everything not saved in the database:
+  - Configuration configures everything not saved in the database:
     - System services
     - System navigation
     - System access control
