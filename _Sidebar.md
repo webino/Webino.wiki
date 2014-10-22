@@ -13,8 +13,8 @@
 
 **How to develop**
 - [Use webino devkit](How-to-use-webino-devkit)
-- [Modules development](How-to-develop-webino-modules)
-- [Apps development](How-to-develop-webino-applications)
+- [Module development](How-to-develop-webino-module)
+- [Application development](How-to-develop-webino-application)
 
 **Continuous integration**
 - [About CI](About-continuous-integration)
