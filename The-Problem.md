@@ -8,7 +8,7 @@ Problematic areas:
   - *HyperText Markup Language* it's a markup by itself.
   - It's not required to add another markup to it, e.g. Smarty, Twig, etc.
   - Templates should be dumb, without logic.
-  - HTML markup templating is mixing logic with static
+  - HTML templates markup is mixing logic with static
   - What when we want to reuse logic, but need to change HTML code
   - What about a little change of a HTML code in another module
   - The solution is decoupling & Inversion of Control
