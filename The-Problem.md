@@ -14,7 +14,7 @@ Problematic areas
   - The solution is decoupling & Inversion of Control
   - [WebinoDraw](https://github.com/webino/WebinoDraw) Layout Renderer
 
-- **Everything configurable**
+- **Modularity**
   - Configuration is a DNA of an application
   - It's required that configuration of one module could be overridden by another, loaded later.
   - Configuration configures everything not saved in the database:
