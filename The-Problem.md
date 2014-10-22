@@ -32,8 +32,8 @@ Problematic areas
   - When one module need to add a column to the particular select of a model in another module
   - [WebinoData](https://github.com/webino/WebinoData) Modular Data Services
 
-- **Static is a hell**
-  - Static calls to a method is a hell, really.
+- **Static is hell**
+  - Static calls to a method is hell, really.
   - Don't use static methods ever. (except in an adapter for some special or legacy code)
 
 ## Continue on
