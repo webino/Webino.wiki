@@ -18,3 +18,20 @@ When development environment and you are ready, it's time to learn how to write 
 - [[How to use webino devkit]]
 - [[How to develop webino modules]]
 - [[How to develop webino applications]]
+
+## Learn how to build
+Automate build routines with continuous integration server.
+
+- [[How to build webino modules]]
+- [[How to build webino applications]]
+
+## Learn how to deliver
+Automate installation of an application to a web server.
+
+- [[How to distribute webino modules]]
+- [[How to deliver webino applications]]
+
+## Learn how to monitor
+web application performance monitoring.
+
+- [[How to monitor web applications]]
