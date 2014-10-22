@@ -2,7 +2,7 @@
 
 Some problems with making web applications led to creating a Webino™ platform.
 
-Problematic areas
+Problematic areas:
 
 - **HTML templates markup**
   - *HyperText Markup Language* it's a markup by itself.
