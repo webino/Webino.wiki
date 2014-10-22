@@ -28,7 +28,8 @@ Problematic areas:
     - etc.
 
 - **Modular data models**
-  - ORM is Anti-moduar Pattern
+  - ORM's are an anti-pattern
+  - Migrations are an anti-pattern
   - What about when one module wants to add a property to the model in another module
   - When one module need to add a column to the particular select of a model in another module
   - [WebinoData](https://github.com/webino/WebinoData) Modular Data Services
