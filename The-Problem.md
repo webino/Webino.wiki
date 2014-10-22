@@ -28,6 +28,7 @@ Problematic areas:
     - etc.
 
 - **Modular data models**
+  - ORM is an Anti-moduar Pattern.
   - What about when one module wants to add a property to the model in another module
   - When one module need to add a column to the particular select of a model in another module
   - [WebinoData](https://github.com/webino/WebinoData) Modular Data Services
@@ -35,6 +36,9 @@ Problematic areas:
 - **Static is hell**
   - Static calls to a method is hell, really.
   - Don't use static methods ever. (except in an adapter for some special or legacy code)
+
+- **Coding style**
+  - Use [PSR-2](http://www.php-fig.org/psr/psr-2/) ever, period.
 
 ## Continue on
 
