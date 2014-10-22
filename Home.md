@@ -17,7 +17,7 @@ When development environment and you are ready, it's time to learn how to write 
 
 - [[How to use webino devkit]]
 - [[How to develop webino module]]
-- [[How to develop webino applications]]
+- [[How to develop webino application]]
 
 ## Learn how to release
 When development isn't enough for you, read [how to release](How-to-release) webino modules and applications.
