@@ -5,7 +5,7 @@ Some problems with making web applications led to creating a Webino™ platform.
 Problematic areas:
 
 - **HTML templates markup**
-  - *HyperText Markup Language* it's a markup by itself.
+  - *HyperText Markup Language* ts a markup by itself.
   - It's not required to add another markup to it, e.g. Smarty, Twig, etc.
   - Templates should be dumb, without logic.
   - HTML templates markup mixes logic with static
