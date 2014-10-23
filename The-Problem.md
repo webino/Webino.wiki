@@ -10,6 +10,7 @@ Problematic areas:
   - Templates should be dumb, without logic.
   - HTML templates markup mixes logic with static
   - What when we want to reuse logic, but need to change HTML code.
+  - What when we want to change logic, but need to reuse HTML code.
   - What about a little change of a HTML code in another module
   - The solution is decoupling & Inversion of Control
   - [WebinoDraw](https://github.com/webino/WebinoDraw) Layout Renderer
