@@ -27,6 +27,7 @@ Problematic areas:
     - Data selects
     - Forms
     - etc.
+  - Stable and extensible [Zend Framework 2](http://framework.zend.com/)
 
 - **Modular data models**
   - ORM's are an anti-pattern
