@@ -11,7 +11,7 @@ To install development toolkit, run `sudo npm install webino-devkit -g`  <br />
 ## How to commit
 
 1. [Fork](https://help.github.com/articles/fork-a-repo/) one of the Webino repositories
-- On your machine, go to Webino modules workspace directory `/var/www/public/webino/modules/`
+- On your machine, go to Webino workspace directory
 - Clone your fork of the Webino repository here
 
 ### Commit a hotfix
@@ -54,16 +54,16 @@ Create a fix when you want to add new feature.
 
 After you create a fork and meanwhile the Webino repository changed, you have to update your fork.
 
-1. Add the remote, call it "upstream":
-  - `git remote add upstream https://github.com/<vendor>/<repo>.git` <br />
+1. Add the remote, call it "upstream": <br />
+  `git remote add upstream https://github.com/<vendor>/<repo>.git` <br />
   *NOTE: Replace "&lt;vendor&gt;" with webino and "&lt;repo&gt;" with required Webino repository name.*
-- Fetch all the branches of that remote into remote-tracking branches:
-  - `git fetch upstream`
-- Make sure that you're on required branch, depends on a type of commit you want to do:
-  - `git checkout <branch>` <br />
+- Fetch all the branches of that remote into remote-tracking branches: <br />
+  `git fetch upstream`
+- Make sure that you're on required branch, depends on a type of commit you want to do: <br />
+  `git checkout <branch>` <br />
   *NOTE: Replace "&lt;branch&gt;" with develop for fix / feature or master for hotfix.*
-- Merge your local branch with the upstream branch.
-  - `git merge upstream/<branch>`
+- Merge your local branch with the upstream branch: <br />
+  `git merge upstream/<branch>`
 
 ### Pitfalls
 
