@@ -4,17 +4,6 @@ Some problems with making web applications led to creating a Webino™ platform.
 
 Problematic areas:
 
-- **HTML templates markup**
-  - *HyperText Markup Language* is a markup by itself
-  - It's not required to add another markup to it, e.g. Smarty, Twig, etc.
-  - Templates should be dumb, without logic.
-  - HTML templates markup mixes logic with static
-  - What when we want to reuse logic, but need to change HTML code.
-  - What when we want to change logic, but need to reuse HTML code.
-  - What about a little change of a HTML code in another module
-  - The solution is decoupling and Inversion of Control
-  - [WebinoDraw](https://github.com/webino/WebinoDraw) Layout Renderer
-
 - **Application modularity**
   - Configuration is a DNA of an application
   - It's required that configuration of one module could be overridden by another, loaded later.
@@ -28,6 +17,17 @@ Problematic areas:
     - Forms
     - etc.
   - Stable and extensible [Zend Framework 2](http://framework.zend.com/)
+
+- **HTML templates markup**
+  - *HyperText Markup Language* is a markup by itself
+  - It's not required to add another markup to it, e.g. Smarty, Twig, etc.
+  - Templates should be dumb, without logic.
+  - HTML templates markup mixes logic with static
+  - What when we want to reuse logic, but need to change HTML code.
+  - What when we want to change logic, but need to reuse HTML code.
+  - What about a little change of a HTML code in another module
+  - The solution is decoupling and Inversion of Control
+  - [WebinoDraw](https://github.com/webino/WebinoDraw) Layout Renderer
 
 - **Modular data models**
   - ORM's are an anti-pattern
