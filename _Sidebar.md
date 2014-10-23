@@ -12,6 +12,7 @@
 - [Webino devkit](How-to-install-webino-devkit)
 
 **How to develop**
+- [Contributing](How-to-contribute)
 - [Use webino devkit](How-to-use-webino-devkit)
 - [Module development](How-to-develop-webino-module)
 - [Application development](How-to-develop-webino-application)
