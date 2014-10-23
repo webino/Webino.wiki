@@ -40,7 +40,10 @@ Problematic areas:
   - Don't use static methods ever. (except in an adapter for some special or legacy code)
 
 - **Coding style**
+  - Use spaces, not tabs.
   - Use [PSR-2](http://www.php-fig.org/psr/psr-2/) ever, period.
+  - Don't overuse class inheritance.
+  - Learn software [design patterns](http://sourcemaking.com/)
 
 ## Continue on
 
