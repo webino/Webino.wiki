@@ -15,6 +15,7 @@ Before any programming it's necessary, that you have configured your development
 ## Learn how to develop
 When development environment and you are ready, it's time to learn how to write some awesome code.
 
+- [[How to contribute]]
 - [[How to use webino devkit]]
 - [[How to develop webino module]]
 - [[How to develop webino application]]
