@@ -45,6 +45,7 @@ Problematic areas:
   - Use [PSR-2](http://www.php-fig.org/psr/psr-2/) ever, period.
   - Don't overuse class inheritance.
   - Learn software [design patterns](http://sourcemaking.com/)
+  - Learn [PHP Micro-Optimizations](http://micro-optimization.com/)
 
 ## Continue on
 
