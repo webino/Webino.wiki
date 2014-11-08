@@ -7,13 +7,19 @@
 - Platform level
 - Application level
 
+TODO
+
 ### Templating
 
 - Object-Oriented templates
 
+TODO
+
 ### Navigation
 
 - Contextual navigation
+
+TODO
 
 ### Data services
 
