@@ -2,19 +2,22 @@
 
 ### Packages levels
 
-TODO
+- Framework level
+- Base level
+- Platform level
+- Application level
 
 ### Templating
 
-TODO
+- Object-Oriented templates
 
 ### Navigation
 
-TODO
+- Contextual navigation
 
 ### Data services
 
-TODO
+- Modular data services
 
 ## Continue on
 
