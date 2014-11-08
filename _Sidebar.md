@@ -1,6 +1,7 @@
 **Webino in theory**
 - [[The problem]]
 - [Architecture](Webino-architecture)
+- [[Terminus technicus]]
 
 **Prerequisites**
 - [[Information for novices]]
