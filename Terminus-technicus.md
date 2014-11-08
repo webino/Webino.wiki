@@ -15,7 +15,6 @@
 
   <dt><strong>lib</strong></dt>
   <dd>class library</dd>
-
-  <dt><strong>TODO</strong></dt>
-  <dd>TODO</dd>
 </dl>
+
+TODO
