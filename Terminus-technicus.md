@@ -2,7 +2,7 @@
 
 <dl>
   <dt><strong>app</strong></dt>
-  <dd>standalone application (front-end + back-end)</dd>
+  <dd>standalone web application (front-end + back-end)</dd>
 
   <dt><strong>web</strong></dt>
   <dd>application front-end</dd>
