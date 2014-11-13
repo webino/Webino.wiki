@@ -3,9 +3,13 @@
 ### Packages levels
 
 - Framework level
+  - Core, framework-like packages
 - Base level
+  - Packages based on top of framework adapter package WebinoBase
 - Platform level
+  - Packages based on top of platform package Webino
 - Application level
+  - Application specific packages, modules
 
 TODO
 
