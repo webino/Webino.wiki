@@ -15,6 +15,18 @@
 
   <dt><strong>lib</strong></dt>
   <dd>class library</dd>
+
+  <dt><strong>CLI</strong></dt>
+  <dd>Command Line Interface aka Terminal</dd>
+
+  <dt><strong>CI</strong></dt>
+  <dd>Continuous Integration</dd>
+
+  <dt><strong>DI</strong></dt>
+  <dd>Dependency Injection</dd>
+
+  <dt><strong>API</strong></dt>
+  <dd>Application Programming Interface</dd>
 </dl>
 
 TODO
