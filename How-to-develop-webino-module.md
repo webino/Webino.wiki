@@ -18,7 +18,7 @@ Setting up the development environment for a module.
 
 Useful when you want to develop your Webino modules instantly.
 
-1. Run `webino mod -name WebinoExample`, replace "WebinoExample" with required module name.
+1. Run `webino mod:WebinoExample`, replace "WebinoExample" with required module name.
 
 ### Semi-automatic
 
