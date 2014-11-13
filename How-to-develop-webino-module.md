@@ -105,7 +105,7 @@ Module test view templates ---------- view/
                                           index/
                                             layout.html
 Testing app autoloader -------------- init_autoloader.php
-Integration tests ----------------- selenium/
+Acceptance tests ------------------ selenium/
                                       WebinoExample/
                                         HomeTest.php
                                       bootstrap.php
