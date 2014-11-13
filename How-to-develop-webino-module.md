@@ -72,7 +72,7 @@ Build logs ---------------------- ._log/
 Testing environment ------------- ._test/
 Testing application --------------- ZendSkeletonApplication/
 Module CLI tools ---------------- bin/
-DI definition generator --------- definition_generator.php
+DI definition generator ----------- definition_generator.php
 Module config ------------------- config/
                                     module.config.php
 Module data assets -------------- data/
