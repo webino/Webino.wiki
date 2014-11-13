@@ -1,5 +1,7 @@
 #### [[HOME]] / Webino in theory / Webino architecture
 
+Webino architecture is highly focused on modularity.
+
 ### Packages levels
 
 - **Framework level**
