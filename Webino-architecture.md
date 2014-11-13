@@ -4,12 +4,16 @@
 
 - Framework level
   - Core, framework-like packages
+  - WebinoDev, WebinoDebug, WebinoDbDump, WebinoCanonicalRedirect, WebinoImageThumb, ...
 - Base level
   - Packages based on top of framework adapter package WebinoBase
+  - WebinoDraw, WebinoData, WebinoNavigation, ...
 - Platform level
   - Packages based on top of platform package Webino
+  - WebinoLang, WebinoImage, WebinoPage, ...
 - Application level
   - Application specific packages, modules
+  - WebinoPageWeb, WebinoPageAdmin, WebinoExampleTheme, ...
 
 TODO
 
