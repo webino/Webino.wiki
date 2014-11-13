@@ -1,5 +1,7 @@
 #### [[HOME]] / Webino in theory / Terminus technicus
 
+## Terms
+
 <dl>
   <dt><strong>app</strong></dt>
   <dd>standalone web application (front-end + back-end)</dd>
@@ -15,18 +17,22 @@
 
   <dt><strong>lib</strong></dt>
   <dd>class library</dd>
+</dl>
 
-  <dt><strong>CLI</strong></dt>
-  <dd>Command Line Interface aka Terminal</dd>
+## Abbreviations
+
+<dl>
+  <dt><strong>API</strong></dt>
+  <dd>Application Programming Interface</dd>
 
   <dt><strong>CI</strong></dt>
   <dd>Continuous Integration</dd>
 
+  <dt><strong>CLI</strong></dt>
+  <dd>Command Line Interface aka Terminal</dd>
+
   <dt><strong>DI</strong></dt>
   <dd>Dependency Injection</dd>
-
-  <dt><strong>API</strong></dt>
-  <dd>Application Programming Interface</dd>
 </dl>
 
 TODO
