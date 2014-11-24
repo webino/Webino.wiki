@@ -3,7 +3,8 @@
 ## Prerequisites
 
 **It's required to have installed the Webino Development Kit**, globally. <br />
-To install development toolkit, run `sudo npm install webino-devkit -g` <br />
+To install development toolkit, run: <br />
+`sudo npm install webino-devkit -g --unsafe-perm` <br />
 [Read more on webino devkit installation](How-to-install-webino-devkit) <br />
 [Read more on webino devkit usage](How-to-use-webino-devkit)
 
