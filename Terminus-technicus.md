@@ -25,6 +25,9 @@
   <dt><strong>API</strong></dt>
   <dd>Application Programming Interface</dd>
 
+  <dt><strong>CD</strong></dt>
+  <dd>Continuous delivery</dd>
+
   <dt><strong>CI</strong></dt>
   <dd>Continuous Integration</dd>
 
