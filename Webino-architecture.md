@@ -17,7 +17,9 @@ Webino architecture is highly focused on modularity.
   - Application specific packages, modules
   - WebinoPageWeb, WebinoPageAdmin, WebinoExampleTheme, ...
 
-TODO
+### Data flow
+
+[![Webino Platform Data Flow](http://media.webino.sk/docs/webino/architecture/Data_flow_w640.jpg)](http://media.webino.sk/docs/webino/architecture/Data_flow.jpg)
 
 ### Templating
 
