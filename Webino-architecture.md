@@ -17,9 +17,9 @@ Webino architecture is highly focused on modularity.
   - Application specific packages, modules
   - WebinoPageWeb, WebinoPageAdmin, WebinoExampleTheme, ...
 
-### Data flow
+### Interactions & Data flow
 
-Following diagram visualizes interaction and data flow from a database to view.
+Following diagram visualizes interactions and data flow from a database to view.
 
 [![Webino Platform Data Flow](http://media.webino.sk/docs/webino/architecture/Data_flow_w640.jpg)](http://media.webino.sk/docs/webino/architecture/Data_flow.jpg)
 
