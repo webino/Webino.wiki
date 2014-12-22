@@ -5,7 +5,7 @@ Webino architecture is highly focused on modularity.
 ### Packages levels
 
 - **Framework level**
-  - Core, framework-like packages
+  - Core, framework-like packages, libraries
   - WebinoDev, WebinoDebug, WebinoDbDump, WebinoCanonicalRedirect, WebinoImageThumb, ...
 - **Base level**
   - Packages based on top of a framework adapter package WebinoBase
