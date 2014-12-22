@@ -25,7 +25,7 @@ Following diagram visualizes interactions and data flow from a database to view.
 
 1. User interacts with web application which sends a request.
 - Request is handled by router and dispatches an action handled by listeners, controllers.
-- Listeners, controllers fetches data from data services, data services fetches data from a database.
+- Listeners, controllers fetches, pushes data from data services, data services fetches, pushes data from a database.
 - Listeners, controllers pushes data to the view model.
 - Renderer fetches data from view model and triggers events, generating view response to web application.
 
