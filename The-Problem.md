@@ -16,7 +16,7 @@ Problematic areas:
     - Data selects
     - Forms
     - etc.
-  - Stable and extensible [Zend Framework 2](http://framework.zend.com/)
+  - Stable and flexible [Zend Framework 2](http://framework.zend.com/)
 
 - **HTML templates markup**
   - *HyperText Markup Language* is a markup by itself
