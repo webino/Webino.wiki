@@ -19,6 +19,8 @@ Webino architecture is highly focused on modularity.
 
 ### Data flow
 
+Following diagram visualizes interaction and data flow from a database to view.
+
 [![Webino Platform Data Flow](http://media.webino.sk/docs/webino/architecture/Data_flow_w640.jpg)](http://media.webino.sk/docs/webino/architecture/Data_flow.jpg)
 
 ### Templating
