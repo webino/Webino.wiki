@@ -24,9 +24,9 @@ Following diagram visualizes interactions and data flow from a database to view.
 [![Webino Platform Data Flow](http://media.webino.sk/docs/webino/architecture/Data_flow_w640.jpg)](http://media.webino.sk/docs/webino/architecture/Data_flow.jpg)
 
 1. User interacts with web application which sends a request.
-- Request is handled by router and dispatches an action handled by listeners, controllers.
-- Listeners, controllers fetches, pushes data from data services, data services fetches, pushes data from a database.
-- Listeners, controllers pushes data to the view model.
+- Request is handled by router and dispatches an action handled by listeners/controllers.
+- Listeners/controllers fetches/pushes data from/to data services, data services fetches/pushes data from/to a database.
+- Listeners/controllers pushes data to the view model.
 - Renderer fetches data from view model and triggers events, generating view response to web application.
 
 ### Templating
