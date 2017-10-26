@@ -6,10 +6,10 @@ Before you can continue further with Webino™, you have to setup some developme
 
 - [Linux](http://www.ubuntu.com/download) (Ubuntu / Debian recommended)
 - [Apache](http://www.apache.org/) Web Server (recommended)
-- [MySQL](http://www.mysql.com/) database
-- [PHP 5.5](http://php.net/) with [Xdebug](http://xdebug.org/)
+- [MySQL](http://www.mysql.com/) / [MariaDB](https://mariadb.org/) / [PostgreSQL](https://www.postgresql.org/) database
+- [PHP 7](http://php.net/) with [Xdebug](http://xdebug.org/)
 - [Selenium](http://www.seleniumhq.org/) Server
-- [NetBeans](https://netbeans.org/downloads/) IDE (recommended)
+- [PhpStorm](https://www.jetbrains.com/phpstorm/) (recommended) / [NetBeans](https://netbeans.org/downloads/) IDE (optional)
 
 **Installation tutorials**
 
